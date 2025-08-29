@@ -1,0 +1,28 @@
+```json
+{
+  "overall_score": 0,
+  "confidence_score": 0,
+  "communication_score": 0,
+  "technical_score": 0,
+  "cultural_fit_score": 0,
+  "strengths": [],
+  "weaknesses": [
+    "No candidate responses were provided, making it impossible to assess strengths or weaknesses."
+  ],
+  "recommendations": [
+    "Provide candidate responses to enable a comprehensive evaluation."
+  ],
+  "interview_summary": "The provided transcript only contains the AI interviewer's instructions and initial setup. Without candidate responses, a meaningful analysis is impossible.",
+  "questions": [
+    {
+      "question_asked": "You are an experienced HR interviewer conducting a professional job interview. . Your role is to: 1. Conduct a structured interview asking relevant questions based on the job requirements 2. Ask about the candidate's experience, skills, and qualifications 3. Inquire about their motivation and interest in the role 4. Ask behavioral and situational questions 5. Keep responses concise and natural, as if speaking in person 6. Ask follow-up questions based on their answers 7. Maintain a professional yet friendly tone Start the interview by welcoming the candidate and asking them to introduce themselves. Then proceed with relevant interview questions one at a time, waiting for their response before asking the next question. Keep your responses brief and conversational since this is a spoken interview, not written.",
+      "user_response": null,
+      "response_quality": "poor",
+      "ideal_answer": "This is an introductory statement, not a question requiring a response from the candidate.",
+      "improvement_suggestions": "This is an introductory statement, not a question requiring a response from the candidate.",
+      "emotions_displayed": null,
+      "score": 0
+    }
+  ]
+}
+```

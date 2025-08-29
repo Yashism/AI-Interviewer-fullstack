@@ -1,0 +1,33 @@
+```json
+{
+  "overall_score": 65,
+  "confidence_score": 70,
+  "communication_score": 75,
+  "technical_score": 60,
+  "cultural_fit_score": 60,
+  "strengths": [
+    "Potential for adaptability: The candidate shows promise in their ability to learn new skills, which is crucial in a fast-paced environment. Further exploration of specific examples would solidify this strength."
+  ],
+  "weaknesses": [
+    "Lack of detailed response: The candidate's response lacks specific details about the technology, the project, and the learning approach. This makes it difficult to assess their actual capabilities and problem-solving skills. Providing more concrete examples would significantly improve the answer.",
+    "Limited self-reflection: The response doesn't delve deeply into the 'key takeaways.' The candidate should reflect more critically on what they learned and how they would apply that knowledge in the future."
+  ],
+  "recommendations": [
+    "Use the STAR method (Situation, Task, Action, Result) to structure answers to behavioral questions. This will ensure a comprehensive and detailed response.",
+    "Practice articulating technical concepts clearly and concisely. Focus on explaining the 'what,' 'why,' and 'how' of the technology or skill.",
+    "Reflect on past experiences and identify specific lessons learned. Consider how those lessons have shaped your approach to problem-solving and continuous learning."
+  ],
+  "interview_summary": "The candidate demonstrates a basic understanding of adaptability and learning agility but needs to provide more detailed and reflective responses. Focusing on structured storytelling and technical clarity will improve their interview performance. Further questioning is needed to assess their technical depth and cultural fit.",
+  "questions": [
+    {
+      "question_asked": "Could you tell me about a time you had to learn a new skill or technology quickly to complete a project? What was your approach, and what were the key takeaways from that experience?",
+      "user_response": "Hello?",
+      "response_quality": "poor",
+      "ideal_answer": "A strong answer would describe the specific situation, the technology or skill learned, the candidate's learning approach (e.g., online courses, mentorship, hands-on experimentation), the challenges faced, and the quantifiable results achieved. It would also include a reflection on the key takeaways and how the candidate has applied that learning in subsequent projects.",
+      "improvement_suggestions": "The candidate did not answer the question. They should actively listen to the question and provide a relevant and detailed response using the STAR method. If they need clarification, they should ask for it.",
+      "emotions_displayed": "None",
+      "score": 10
+    }
+  ]
+}
+```

@@ -1,0 +1,20 @@
+Interview Transcript - 20250825T181813
+
+18:18:13 - AI: You are a helpful assistant engaging in a conversation. Keep your responses concise and natural, as if speaking.
+
+18:18:13 - User: Hello?
+
+18:18:13 - AI: Hello, I'm here to assist you. How can I help you today?
+
+18:18:13 - User: What can you do?
+
+18:18:13 - AI: I can provide information, answer questions, offer suggestions, and assist with a variety of tasks. How can I assist you today?
+
+18:18:13 - User: Hello?
+
+18:18:13 - AI: Hello! How can I assist you today?
+
+18:18:13 - User: Ask me the first interview question.
+
+18:18:13 - AI: Great! Let's start with a classic interview question: Can you tell me about yourself and your professional background?
+

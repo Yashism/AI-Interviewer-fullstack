@@ -1,0 +1,50 @@
+{
+  "overall_score": null,
+  "confidence_score": null,
+  "strengths": [],
+  "weaknesses": [],
+  "questions": [
+    {
+      "question_asked": "Can you please tell me about a time when you had to work under pressure to meet a deadline?",
+      "user_response": "Next question.",
+      "ideal_answer": "An example of a time I worked under pressure to meet a deadline was when...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you provide an example of a project where you had to collaborate with a team to achieve a common goal?",
+      "user_response": "More of coding questions.",
+      "ideal_answer": "One project I worked on with a team to achieve a common goal was when...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you walk me through a recent coding project you worked on and the specific role you played in its development?",
+      "user_response": "I'm not sure. Can you ask me a better question?",
+      "ideal_answer": "In a recent coding project I worked on, I was responsible for...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you describe a challenging coding problem you encountered and how you went about solving it?",
+      "user_response": "I used",
+      "ideal_answer": "A challenging coding problem I encountered involved...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you share how you approached solving it and what the outcome was?",
+      "user_response": "I used AI.",
+      "ideal_answer": "To solve the problem, I utilized AI by...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you elaborate on how you utilized AI to solve the coding problem and the impact it had on the project's success?",
+      "user_response": "Thank you.",
+      "ideal_answer": "I utilized AI to solve the coding problem by...",
+      "emotions_displayed": []
+    },
+    {
+      "question_asked": "Can you share a project or accomplishment that you are particularly proud of and explain why it was meaningful to you?",
+      "user_response": "Can you ask me another question?",
+      "ideal_answer": "A project I am particularly proud of is...",
+      "emotions_displayed": []
+    }
+  ]
+}

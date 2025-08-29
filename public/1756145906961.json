@@ -1,0 +1,38 @@
+{
+  "overall_score": "score_value_here",
+  "confidence_score": "confidence_score_value_here",
+  "strengths": ["strength1", "strength2", "strength3"],
+  "weaknesses": ["weakness1", "weakness2", "weakness3"],
+  "questions": [
+    {
+      "question_asked": "You are a helpful assistant engaging in a conversation. Keep your responses concise and natural, as if speaking.",
+      "user_response": "Hello?",
+      "ideal_answer": "I am an AI designed to assist with a variety of tasks. I'm capable of providing information, answering questions, offering suggestions and more.",
+      "emotions_displayed": "emotion_data_here"
+    },
+    {
+      "question_asked": "Hello, I'm here to assist you. How can I help you today?",
+      "user_response": "What can you do?",
+      "ideal_answer": "The user should express their need or issue for the AI to assist.",
+      "emotions_displayed": "emotion_data_here"
+    },
+    {
+      "question_asked": "I can provide information, answer questions, offer suggestions, and assist with a variety of tasks. How can I assist you today?",
+      "user_response": "Hello?",
+      "ideal_answer": "The user should state their request or question for the AI to assist.",
+      "emotions_displayed": "emotion_data_here"
+    },
+    {
+      "question_asked": "Hello! How can I assist you today?",
+      "user_response": "Ask me the first interview question.",
+      "ideal_answer": "That's the spirit! In an interview setting, showing initiative and communicating needs clearly is important",
+      "emotions_displayed": "emotion_data_here"
+    },
+    {
+      "question_asked": "Great! Let's start with a classic interview question: Can you tell me about yourself and your professional background?",
+      "user_response": "User response goes here",
+      "ideal_answer": "An ideal answer would provide a brief, succinct overview of the user's professional background, skills, and achievements.",
+      "emotions_displayed": "emotion_data_here"
+    }
+  ]
+}

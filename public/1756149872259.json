@@ -1,0 +1,26 @@
+{
+  "overall_score": 80,
+  "confidence_score": 75,
+  "strengths": ["clear communication", "relevant educational background", "confidence"],
+  "weaknesses": ["lack of work experience", "insufficient detail on relevant skills", "lack of preparedness for interview"],
+  "questions": [
+       {
+         "question_asked": "Hello, welcome to the interview. Could you please start by introducing yourself and sharing a bit about your background and experience?",
+         "user_response": "Sure. I'm Yash, and I've been",
+         "ideal_answer": "Sure, I am Yash. I have recently graduated with a degree in Computer Science from the University of Texas at Arlington. During my studies, I focused on machine learning and artificial intelligence, which I believe are particularly relevant for this role. I also have some internship experience where I implemented these concepts in real-world projects.",
+         "emotions_displayed": "neutral"
+       },
+       {
+         "question_asked": "Thank you, Yash. Could you please elaborate on your professional background and highlight some key experiences or skills that you believe make you a strong candidate for this role?",
+         "user_response": "doing computer science at the University of Texas at Arlington.",
+         "ideal_answer": "Sure, as I mentioned earlier, my academic background is in computer science and I specialized in artificial intelligence and machine learning. I interned at XYZ Company where I worked on the development and implementation of AI algorithms in image recognition which resulted in a 20% increase in process efficiency. I am confident that this experience and my technical skills make me a strong candidate for this role.",
+          "emotions_displayed": "nervous"
+       },
+      {
+        "question_asked": "That's great to hear, Yash. How has your computer science education prepared you for the position you are applying for? Can you share any specific projects or coursework that you feel are relevant to this role?",
+        "user_response": "Um, I've done some programming and stuff.",
+        "ideal_answer": "My Computer Science education has equipped me with a strong understanding of programming, data structures, and algorithms. In my Machine Learning course, we worked on a project where we developed a recommendation system, a problem-solving component common in most software today. This concrete example, along with a theoretical background, has prepared me for the challenges of this position.",
+        "emotions_displayed": "uncertain"
+      }
+    ]
+}

@@ -1,0 +1,42 @@
+```json
+{
+  "overall_score": 10,
+  "confidence_score": 10,
+  "communication_score": 10,
+  "technical_score": 10,
+  "cultural_fit_score": 10,
+  "strengths": [
+    "None identified due to lack of substantive responses. A strength could have been adaptability if the candidate had answered the first question effectively."
+  ],
+  "weaknesses": [
+    "Lack of engagement and willingness to answer questions. The candidate immediately skipped the first question, demonstrating a lack of preparation and potentially a negative attitude. This is a significant red flag.",
+    "Poor communication skills. By refusing to answer the questions, the candidate failed to demonstrate any communication skills, including the ability to articulate thoughts, provide examples, or engage in a professional conversation."
+  ],
+  "recommendations": [
+    "Practice answering common interview questions, including behavioral questions, using the STAR method (Situation, Task, Action, Result).",
+    "Prepare specific examples from past experiences that demonstrate key skills and competencies relevant to the job description.",
+    "Demonstrate enthusiasm and engagement during the interview. Ask clarifying questions if needed, and show a genuine interest in the role and the company."
+  ],
+  "interview_summary": "The candidate demonstrated extremely poor engagement and a lack of preparation by refusing to answer the interview questions. This behavior raises serious concerns about their professionalism, communication skills, and overall suitability for the role. The interview was effectively terminated due to the candidate's non-participation.",
+  "questions": [
+    {
+      "question_asked": "To start us off, could you tell me about a time you had to adapt to a significant change in priorities while working on a project? How did you handle it, and what was the outcome?",
+      "user_response": "Next question.",
+      "response_quality": "poor",
+      "ideal_answer": "A strong answer would describe a specific situation where priorities shifted, the actions taken to adapt (e.g., reassessing timelines, communicating with stakeholders, reprioritizing tasks), and the positive outcome achieved despite the change.",
+      "improvement_suggestions": "Instead of refusing to answer, the candidate should have asked for clarification if needed or taken a moment to gather their thoughts. Even a brief, relevant answer would have been better than skipping the question entirely. The candidate should have used the STAR method to structure their response.",
+      "emotions_displayed": "Boredom, Confusion",
+      "score": 5
+    },
+    {
+      "question_asked": "Thinking about your previous experiences, tell me about a time you had to learn a completely new skill or technology on the job. What was your approach, and what were the biggest challenges you faced?",
+      "user_response": "",
+      "response_quality": "poor",
+      "ideal_answer": "A good answer would detail the new skill or technology, the candidate's learning approach (e.g., online courses, mentorship, self-study), the challenges encountered, and how they overcame them. The response should highlight resourcefulness, adaptability, and a willingness to learn.",
+      "improvement_suggestions": "The candidate did not respond to the question. They should have provided a detailed example of a time they learned a new skill, highlighting their learning process and problem-solving abilities.",
+      "emotions_displayed": "None",
+      "score": 5
+    }
+  ]
+}
+```

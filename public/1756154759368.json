@@ -1,0 +1,38 @@
+{
+  "overall_score": "60",
+  "confidence_score": "50",
+  "strengths": ["Takes initiative", "Team collaboration", "Adaptability"],
+  "weaknesses": ["Lacks depth in answers", "Limited problem-solving examples", "Inconsistent communication"],
+  "questions": [
+    {
+      "question_asked": "Could you please introduce yourself and share a bit about your background and experience?",
+      "user_response": "Sure. I'm, Josh, and I",
+      "ideal_answer": "My name is Josh, and I've spent the last few years developing my skills in software development, particularly focusing on AI and database systems.",
+      "emotions_displayed": "Confusion, Surprise"
+    },
+    {
+      "question_asked": "Could you please tell me about a challenging project you worked on and how you overcame obstacles to successfully complete it?",
+      "user_response": "I worked on AI interviewer, and I couldn't do it.",
+      "ideal_answer": "Yes, a particularly challenging project I worked on was developing an AI Interview software. I faced several challenges, especially in database management, but was able escape complications by seeking help and using resources effectively.",
+      "emotions_displayed": "Frustration, Doubt"
+    },
+    {
+      "question_asked": "Database management can indeed be complex. When you faced challenges with it, did you seek help from colleagues or resources to try to overcome the obstacles?",
+      "user_response": "Yes. I asked my team lead, but",
+      "ideal_answer": "Yes, I reached out to my team lead for assistance whenever I was stuck. I also utilized online resources to enhance my understanding of the subject.",
+      "emotions_displayed": "Relief, Acknowledgement"
+    },
+    {
+      "question_asked": "It's great that you reached out to your team lead for assistance. In situations like this, how did you collaborate with your team to find a solution to the database management challenges you encountered?",
+      "user_response": "From his",
+      "ideal_answer": "Whenever I encountered any challenges, I would connect with my team and discuss with them the problem at hand. Together, we would brainstorm and come up with effective solutions. The guidance of my team lead was invaluable during these discussions.",
+      "emotions_displayed": "Unclear mixed emotions"
+    },
+    {
+      "question_asked": "Utilizing the resources provided by your team lead demonstrates your ability to adapt and learn. How did applying those resources help you in resolving the database management challenges you were facing?",
+      "user_response": "He gave me the resources and I applied it.",
+      "ideal_answer": "The resources provided by my team lead were extremely effective in resolving the challenges. I was able to learn new ways to handle database management, which improved my efficiency and problem-solving skills.",
+      "emotions_displayed": "Satisfaction, Gratitude"
+    }
+  ]
+}

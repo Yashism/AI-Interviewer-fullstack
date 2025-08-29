@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avatar Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .avatar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .avatar-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.2s;
+            min-height: 400px;
+        }
+        
+        .avatar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .avatar-image-container {
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .avatar-image {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        
+        .avatar-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .avatar-info {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+            font-size: 12px;
+            font-family: monospace;
+            text-align: left;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #666;
+            display: inline-block;
+            width: 80px;
+            text-align: left;
+        }
+        
+        .copy-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 10px;
+            margin-left: 5px;
+            float: right;
+        }
+        
+        .copy-button:hover {
+            background-color: #0056b3;
+        }
+        
+        .status-active {
+            color: #28a745;
+            font-weight: bold;
+        }
+        
+        .status-premium {
+            color: #ffc107;
+            font-weight: bold;
+        }
+        
+        .status-free {
+            color: #28a745;
+            font-weight: bold;
+        }
+        
+        .search-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .search-input {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 300px;
+            max-width: 90%;
+        }
+        
+        .loading {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            margin: 50px 0;
+        }
+        
+        .error {
+            text-align: center;
+            font-size: 16px;
+            color: #dc3545;
+            margin: 50px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>HeyGen Avatar Gallery</h1>
+        <p>Browse all available avatars with their IDs and voice configurations</p>
+        <div id="avatar-count"></div>
+    </div>
+    
+    <div class="search-container">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search avatars by name or ID...">
+    </div>
+    
+    <div id="loading" class="loading">Loading avatars...</div>
+    <div id="error" class="error" style="display: none;">Failed to load avatars. Please make sure avatar.json is in the same directory.</div>
+    
+    <div class="avatar-grid" id="avatarGrid"></div>
+
+    <script>
+        let allAvatars = [];
+
+        async function loadAvatars() {
+            try {
+                const response = await fetch('./avatar.json');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch avatar.json');
+                }
+                const data = await response.json();
+                allAvatars = data.data?.avatars || [];
+                
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('avatar-count').innerHTML = `<strong>${allAvatars.length} avatars available</strong>`;
+                
+                displayAvatars(allAvatars);
+            } catch (error) {
+                console.error('Error loading avatars:', error);
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('error').style.display = 'block';
+            }
+        }
+
+        function displayAvatars(avatars) {
+            const grid = document.getElementById('avatarGrid');
+            grid.innerHTML = '';
+            
+            avatars.forEach(avatar => {
+                const card = createAvatarCard(avatar);
+                grid.appendChild(card);
+            });
+        }
+
+        function createAvatarCard(avatar) {
+            const card = document.createElement('div');
+            card.className = 'avatar-card';
+            
+            card.innerHTML = `
+                <div class="avatar-image-container">
+                    <img src="${avatar.preview_image_url}" 
+                         alt="${avatar.avatar_name}" 
+                         class="avatar-image"
+                         onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjhmOWZhIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNjY2Ij5JbWFnZSBub3QgZm91bmQ8L3RleHQ+Cjwvc3ZnPg=='">
+                </div>
+                <div class="avatar-name">${avatar.avatar_name}</div>
+                <div class="avatar-info">
+                    <span class="info-label">Avatar ID:</span> ${avatar.avatar_id}
+                    <button class="copy-button" onclick="copyToClipboard('${avatar.avatar_id}')">Copy</button>
+                </div>
+                <div class="avatar-info">
+                    <span class="info-label">Gender:</span> ${avatar.gender || 'N/A'}
+                </div>
+                <div class="avatar-info">
+                    <span class="info-label">Voice ID:</span> ${avatar.default_voice_id || 'N/A'}
+                    ${avatar.default_voice_id ? `<button class="copy-button" onclick="copyToClipboard('${avatar.default_voice_id}')">Copy</button>` : ''}
+                </div>
+                <div class="avatar-info">
+                    <span class="info-label">Premium:</span> <span class="${avatar.premium ? 'status-premium' : 'status-free'}">${avatar.premium ? 'YES' : 'NO'}</span>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(function() {
+                // Show brief success feedback
+                const button = event.target;
+                const originalText = button.textContent;
+                button.textContent = 'Copied!';
+                button.style.backgroundColor = '#28a745';
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.backgroundColor = '#007bff';
+                }, 1000);
+            }).catch(function(err) {
+                console.error('Failed to copy text: ', err);
+                // Fallback for browsers that don't support clipboard API
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                document.body.appendChild(textArea);
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    const button = event.target;
+                    const originalText = button.textContent;
+                    button.textContent = 'Copied!';
+                    button.style.backgroundColor = '#28a745';
+                    setTimeout(() => {
+                        button.textContent = originalText;
+                        button.style.backgroundColor = '#007bff';
+                    }, 1000);
+                } catch (err) {
+                    console.error('Fallback copy failed:', err);
+                }
+                document.body.removeChild(textArea);
+            });
+        }
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            if (searchTerm === '') {
+                displayAvatars(allAvatars);
+                return;
+            }
+            
+            const filteredAvatars = allAvatars.filter(avatar => {
+                return avatar.avatar_name.toLowerCase().includes(searchTerm) ||
+                       avatar.avatar_id.toLowerCase().includes(searchTerm) ||
+                       (avatar.default_voice_id && avatar.default_voice_id.toLowerCase().includes(searchTerm)) ||
+                       (avatar.gender && avatar.gender.toLowerCase().includes(searchTerm));
+            });
+            
+            displayAvatars(filteredAvatars);
+        });
+
+        // Load avatars when page loads
+        window.addEventListener('DOMContentLoaded', loadAvatars);
+    </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+```json
+{
+  "overall_score": 0,
+  "confidence_score": 0,
+  "communication_score": 0,
+  "technical_score": 0,
+  "cultural_fit_score": 0,
+  "strengths": [],
+  "weaknesses": [
+    "No interview data was provided to analyze. Please provide the interview transcript and emotion data to receive a complete analysis."
+  ],
+  "recommendations": [
+    "Provide the interview transcript and emotion data to receive a complete analysis."
+  ],
+  "interview_summary": "No interview data was provided to analyze. Please provide the interview transcript and emotion data to receive a complete analysis.",
+  "questions": []
+}
+```
